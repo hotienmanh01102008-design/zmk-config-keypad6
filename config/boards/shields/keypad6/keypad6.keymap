@@ -1,1 +1,16 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
 
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        default_layer {
+            bindings = <
+                &kp LC(C)    &kp LC(V)
+                &kp LC(Z)    &kp C_MUTE
+                &kp C_VOL_DN &kp C_VOL_UP
+            >;
+        };
+    };
+};
