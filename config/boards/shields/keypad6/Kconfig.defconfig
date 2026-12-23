@@ -1,1 +1,6 @@
+if SHIELD_KEYPAD6
 
+config ZMK_KEYBOARD_NAME
+    default "Keypad 6"
+
+endif
