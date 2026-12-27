@@ -9,7 +9,7 @@
             bindings = <
                 &kp LC(C)    &kp LC(V)
                 &kp LC(Z)    &kp C_MUTE
-                &kp C_VOL_DN &kp C_VOL_UP
+                &kp A        &kp C_VOL_UP
             >;
         };
     };
