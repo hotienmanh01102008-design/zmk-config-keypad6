@@ -7,9 +7,9 @@
 
         default_layer {
             bindings = <
-                &kp LC(C)    &kp LC(V)
-                &kp LC(Z)    &kp C_MUTE
-                &kp A        &kp C_VOL_UP
+                &kp E        &kp D
+                &kp W        &kp S
+                &kp Q        &kp A
             >;
         };
     };
