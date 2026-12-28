@@ -7,9 +7,9 @@
 
         default_layer {
             bindings = <
-                &kp E  &kp D
-                &kp W  &kp S
-                &kp Q  &kp A
+                &kp E        &kp D
+                &kp W        &kp S
+                &kp Q        &kp A
             >;
         };
     };
